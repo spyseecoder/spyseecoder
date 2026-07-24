@@ -6,7 +6,7 @@
   </a>
 
   <p align="center">
-    <b>Associate Software Engineer Trainee @ Sysfore Technologies</b><br>
+    <b>Full Stack Developer</b><br>
     <i>B.E. Computer Science & Engineering (AIML) &bull; AMC Engineering College, VTU</i>
   </p>
 
