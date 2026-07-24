@@ -254,9 +254,9 @@ Industry & Project History
   </a>
 </div>
 
+
 ---
 
-## GitHub Analytics
 
 <!-- <div align="center">
 
@@ -277,9 +277,8 @@ Industry & Project History
 
 </div> -->
 
----
 
-## Contribution Activity
+
 
 <!-- <div align="center">
   <img src="https://raw.githubusercontent.com/spyseedragon/spyseedragon/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
