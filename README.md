@@ -258,7 +258,7 @@ Industry & Project History
 
 ## GitHub Analytics
 
-<div align="center">
+<!-- <div align="center">
 
   <table border="0">
     <tr>
@@ -275,17 +275,17 @@ Industry & Project History
 
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=spyseedragon&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-</div>
+</div> -->
 
 ---
 
 ## Contribution Activity
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://raw.githubusercontent.com/spyseedragon/spyseedragon/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 </div>
 
----
+--- -->
 
 ## Let's Connect
 
